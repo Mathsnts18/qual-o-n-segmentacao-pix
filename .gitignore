@@ -1,0 +1,17 @@
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
+
+# Material do curso (não publicar)
+*.pdf
+exercicio-01-qual-o-n.md
+
+# Base de dados do curso (não publicar)
+data/
